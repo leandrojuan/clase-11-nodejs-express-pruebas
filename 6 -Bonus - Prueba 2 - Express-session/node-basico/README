@@ -1,0 +1,10 @@
+Express-session: Para manejar sesiones de usuario, importante para autenticación.
+
+(Es un Proyecto basico, sin bcrypt (passwordL cifrado) con Registro y Inicio de Sesión)
+data/usuario.json: 
+    "usuario": "leandro",
+    "password": "1234"
+
+Terminal: 
+1 - npm install
+2 - nodemon

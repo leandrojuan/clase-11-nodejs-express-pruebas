@@ -1,0 +1,23 @@
+<%- include('partials/header.ejs') %>
+
+        <div class="container text-center">
+            <h1 class="nav-item links color">¡Bienvenidos a Node, Express y Express-session!</h1>
+
+          <% if (usuario) { %>
+            <div class="bienvenida-card">
+              <h2>¡Hola, <span class="user-highlight"><%= usuario %></span>!</h2>
+              <p>Gracias por confiar en nosotros. Tienes acceso completo a todas las funciones.</p>
+              <a href="/contactos" class="btn-secondary">Ir al formulario de contacto</a>
+            </div>
+          <% } else { %>
+            <div class="inicio-card">
+              <p>🔒 Esta aplicación incluye áreas protegidas para usuarios registrados.</p>
+              <div class="inicio-buttons">
+                <a href="/login" class="btn-outline">Iniciar sesión</a>
+                <a href="/register" class="btn-secondary">Crear cuenta</a>
+              </div>
+            </div>
+          <% } %>
+        </div>
+<%- include('partials/footer.ejs') %>
+

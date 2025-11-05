@@ -1,0 +1,5 @@
+Nodemailer hace que enviar correos electrónicos desde una aplicación Node.js sea sencillo y seguro, sin incorporar ninguna dependencia en tiempo de ejecución.
+Mailtrap: Es una API para 
+
+1 - npm install
+2 - nodemon

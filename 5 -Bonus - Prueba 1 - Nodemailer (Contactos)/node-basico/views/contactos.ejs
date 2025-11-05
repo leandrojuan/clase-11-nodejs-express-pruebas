@@ -1,0 +1,35 @@
+<%- include('partials/header') %>
+      <br>
+      <div class="card-3 shadow p-4 text-center" id="contactos">
+            <div class="container text-center">
+            <h1 class="nav-item links color">Contactos</h1>
+        </div>
+        <form method="POST" action="/contactos" class="formulario" >
+          
+          <% if (typeof statusMessage !== "undefined") { %> 
+            <span class="gracias"><%= statusMessage %></span>
+          <% } %>
+          
+            <div class="contacto">
+              <div class="form-group m-3">
+                <label for="name" class="form-label">Nombre y Apellido</label>
+                <input type="text" name="name" class="form-control" placeholder="Su Nombre..." value="" pattern="^[A-Za-zÁÉÍÓÚÑáéíóúñ\s]+$" required />
+              </div>
+              <div class="form-group m-3">
+                <label for="email" class="form-label">Correo electrónico</label>
+                <input type="email" name="email" class="form-control" placeholder="Tu Correo Electrónico" value="" pattern="^[^\s@]+@[^\s@]+\.[^\s@]+$" required />
+              </div>
+              <div class="form-group m-3">
+                <label for="message" class="form-label">Mensaje</label>
+                <textarea id="message" name="message" class="form-control" rows="4" placeholder="Tu Mensaje" value="" required></textarea>
+              </div>
+              <div class="form-group m-3">
+                <button type="submit" class="btn btn-secondary w-100">Enviar</button>
+              </div>
+            </div>
+          
+        </form>
+      </div>
+      <br>
+
+<%- include('partials/footer.ejs') %>
